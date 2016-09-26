@@ -25,7 +25,8 @@ To calculate the parameters for a bloom filter with the desired false positive r
 
 ```csharp
 
-// Get parameters for a filter that expects to see 10,000 distinct items and for which we want a 1 in 100,000 false positive rate
+// Get parameters for a filter that expects to see 10,000 distinct items and for which 
+// we want a 1 in 100,000 false positive rate
 IBloomFilterParameters parameters = BloomUtils.CalculateBloomParameters(10000, 100000);
 
 ```
