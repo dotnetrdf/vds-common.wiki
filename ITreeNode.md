@@ -1,4 +1,4 @@
-[Home](Home) > [Trees](Trees) > ITreeNode
+[Home](Home) > [Trees](Trees) > [ITree](ITree) > ITreeNode
 
 # ITreeNode
 
