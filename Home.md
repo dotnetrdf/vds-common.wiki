@@ -4,10 +4,10 @@ It provides a variety of useful data structures for .Net programming including t
 
 The data structures are grouped as follows:
 
-* [Collections]
-  * [Enumerations]
-* [Filters]
-* [References]
-* [Trees]
-* [Tries]
+* [Collections](Collections)
+  * [Enumerations](Enumerations)
+* [Filters](Filters)
+* [References](References)
+* [Trees](Trees)
+* [Tries](Tries)
 
