@@ -6,7 +6,8 @@ The `VDS.Common.Collections.Enumerations` namespace provides a range of useful e
 
 There is an `EnumerableExtensions` class which provides extension methods that make these easily accessible to users in a fluent fashion.  The following table gives the extension methods and a brief description of each, the later sections of this page discuss each in more detail.
 
-|= Extension Method |= Functionality |
+|  Extension Method |  Functionality |
+|:------------------|:---------------|
 | `LongTake()` | Takes a number of items from another enumerable |
 | `LongSkip()` | Skips a number of items from another enumerable |
 | `AddIfMissing()` | Adds an item if it is missing from the other enumerable |
