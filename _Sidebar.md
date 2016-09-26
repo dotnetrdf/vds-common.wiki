@@ -21,3 +21,7 @@
     * [ScapegoatTree](ScapegoatTree)
     * [UnbalancedBinaryTree](UnbalancedBinaryTree)
   * [TreeExtensions](TreeExtensions)
+* [Tries](Tries)
+  * [Trie](Trie)
+    * [TrieNode](TrieNode)
+    * [StringTrie](StringTrie)
