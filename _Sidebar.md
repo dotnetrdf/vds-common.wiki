@@ -6,3 +6,7 @@
   * [Enumerations](Enumerations)
 * [Filters](Filters)
   * [Bloom Filters](BloomFilters)
+* [References](References)
+  * [NestedReference](NestedReference)
+  * [ThreadIsolatedReference](ThreadIsolatedReference)
+  * [ThreadIsolatedValue](ThreadIsolatedValue)
